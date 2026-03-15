@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>My Todos</h1>
+
+    <!-- Add todo form -->
+    <div class="add-form">
+      <input
+        type="text"
+        id="todo-input"
+        placeholder="What do you need to do?"
+        autocomplete="off"
+      />
+      <button id="add-btn">Add</button>
+    </div>
+
+    <!-- Todo list renders here -->
+    <ul id="todo-list"></ul>
+
+    <p id="empty-msg" class="empty">No todos yet. Add one above!</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
